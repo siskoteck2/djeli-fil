@@ -16,6 +16,31 @@
 .visit{background:var(--green);color:white;padding:75px 0;text-align:center}.visit h2{font:600 clamp(32px,4vw,48px) "Playfair Display",serif;margin:13px 0}.visit p{color:#d0d8cf;font-size:14px;line-height:1.8;max-width:550px;margin:0 auto 25px}.visit .btn{background:#e3a16a;color:#24392e}.footer{padding:28px 0;background:#182e25;color:#c4cec5}.footer-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;font-size:11px}.footer strong{font:700 20px "Playfair Display",serif;color:#fff}.demo{position:fixed;left:14px;bottom:14px;z-index:15;background:#fff8e8;border:1px solid #e8d4a8;color:#725b2c;padding:9px 12px;border-radius:4px;font-size:10px;font-weight:700;box-shadow:0 5px 20px #00000012}.toast{position:fixed;left:50%;bottom:65px;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#182e25;color:#fff;padding:14px 18px;border-radius:6px;font-size:12px;max-width:calc(100% - 32px);text-align:center;transition:.25s;z-index:30}.toast.show{opacity:1;transform:translate(-50%,0)}
 @media(max-width:760px){.links{display:none;position:absolute;top:76px;left:0;right:0;background:var(--paper);padding:12px 22px 22px;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0}.links.open{display:flex}.links a{padding:13px 0;border-bottom:1px solid var(--line)}.links .order{margin-top:14px}.menu{display:block}.hero-grid{grid-template-columns:1fr;gap:20px;padding-top:55px}.hero-art{height:330px}.coffee-photo{width:78%}.stamp{left:3%;bottom:5px;width:100px;height:100px}.intro{padding:60px 0}.menu-section,.experience{padding:65px 0}.menu-grid{grid-template-columns:1fr}.experience-grid{grid-template-columns:1fr;gap:35px}.experience-image{height:290px}.footer-inner{flex-direction:column;text-align:center}.wrap{width:min(100% - 34px,1120px)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+
+/* KOOL Café : accueil de quartier, chaleureux et direct */
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.top{letter-spacing:.06em;text-transform:none}
+.nav{height:70px}
+.logo{font-size:29px}
+.hero{background:#eee6d7}
+.hero-grid{min-height:535px;gap:7vw}
+.hero-art{height:390px}
+.coffee-photo{width:88%;height:88%;border-radius:2px;box-shadow:12px 12px 0 #d8c8ad}
+.stamp{left:-5px;bottom:4px;width:104px;height:104px;border:0;outline:0;transform:none;font-size:14px}
+.intro{padding:65px 0 75px}
+.menu-section{background:#f2eee5}
+.menu-grid{grid-template-columns:1fr;gap:0;border-top:1px solid var(--line)}
+.dish{background:transparent;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:19px 8px}
+.dish:hover{background:#fffdf8}
+.dish h3{font-size:19px}
+.add-item{border-radius:0}
+.cart-fab{border-radius:4px}
+.cart-sheet{border-radius:4px}
+.experience-image{border-radius:0}
+.map-frame{border-radius:0}
+.visit{background:#263d32}
+@media(max-width:760px){.hero-grid{padding-top:45px}.coffee-photo{width:84%;height:84%;box-shadow:8px 8px 0 #d8c8ad}.dish{padding:17px 2px}}
+
 </style>
 </head>
 <body>
@@ -27,6 +52,7 @@
 <section class="menu-section" id="carte"><div class="wrap"><div class="section-head"><div class="eyebrow">À découvrir</div><h2 class="section-title">La carte du moment</h2><p>Quelques incontournables pour se faire plaisir.</p></div><div class="menu-grid">
 <article class="dish"><div class="dish-main"><h3>Espresso</h3><p>Café court.</p></div><div class="dish-actions"><span class="price">500 F</span><button class="add-item" type="button">Ajouter +</button></div></article>
 <article class="dish"><div class="dish-main"><h3>Café moulu</h3><p>Café.</p></div><div class="dish-actions"><span class="price">200 F</span><button class="add-item" type="button">Ajouter +</button></div></article>
+<article class="dish"><div class="dish-main"><h3>Thé au citron</h3><p>Thé parfumé au citron.</p></div><div class="dish-actions"><span class="price">100 F</span><button class="add-item" type="button">Ajouter +</button></div></article>
 <article class="dish"><div class="dish-main"><h3>Menthe au lait</h3><p>Boisson à la menthe et au lait.</p></div><div class="dish-actions"><span class="price">500 F</span><button class="add-item" type="button">Ajouter +</button></div></article>
 <article class="dish"><div class="dish-main"><h3>Cappuccino</h3><p>Café onctueux.</p></div><div class="dish-actions"><span class="price">500 F</span><button class="add-item" type="button">Ajouter +</button></div></article>
 <article class="dish"><div class="dish-main"><h3>Café au lait</h3><p>Café adouci au lait.</p></div><div class="dish-actions"><span class="price">200 F</span><button class="add-item" type="button">Ajouter +</button></div></article>
