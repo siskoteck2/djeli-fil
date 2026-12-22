@@ -78,9 +78,15 @@
         <div class="steps"><article class="step"><span class="step-number">01 — ÉCOUTER</span><h3>Comprendre votre besoin</h3><p>Nous échangeons sur votre activité, vos objectifs et les personnes que vous souhaitez toucher.</p></article><article class="step"><span class="step-number">02 — CONCEVOIR</span><h3>Définir la bonne réponse</h3><p>Nous construisons une proposition claire, adaptée à votre réalité et à vos priorités.</p></article><article class="step"><span class="step-number">03 — RÉALISER</span><h3>Donner vie au projet</h3><p>Nous créons, ajustons et validons les éléments avec vous, sans perdre de vue l'essentiel.</p></article><article class="step"><span class="step-number">04 — ACCOMPAGNER</span><h3>Vous aider à avancer</h3><p>Nous préparons la mise en ligne et vous guidons pour prendre en main votre solution.</p></article></div>
       </div>
     </section>
-    <section class="section contact" id="contact"><div class="container"><div class="contact-panel"><div><div class="section-kicker">Et si on en parlait ?</div><h2>Votre prochaine idée<br>mérite de prendre forme.</h2><p>Présentez-nous votre projet. Nous prendrons le temps de comprendre votre besoin et d'identifier les prochaines étapes.</p></div><a class="button" href="mailto:">Nous contacter <span>↗</span></a></div></div></section>
+    <section class="section contact" id="contact"><div class="container"><div class="contact-panel"><div><div class="section-kicker">Et si on en parlait ?</div><h2>Votre prochaine idée<br>mérite de prendre forme.</h2><p>Présentez-nous votre projet. Nous prendrons le temps de comprendre votre besoin et d'identifier les prochaines étapes.</p></div><a class="button" href="https://wa.me/2250707249678?text=Bonjour%20DJELI%20FIL%2C%20je%20souhaite%20parler%20de%20mon%20projet." target="_blank" rel="noopener noreferrer">Écrire sur WhatsApp <span>↗</span></a></div></div></section>
   </main>
   <footer><div class="container footer-inner"><div><div class="footer-brand">DJELI FIL</div><div class="footer-note">Le digital, avec du sens.</div></div><div class="footer-links"><a href="#services">Services</a><a href="#agence">L'agence</a><a href="#contact">Contact</a></div><div class="footer-note">© <span id="year"></span> DJELI FIL. Tous droits réservés.</div></div></footer>
+  <a class="whatsapp-float" href="https://wa.me/2250707249678?text=Bonjour%20DJELI%20FIL%2C%20je%20vous%20contacte%20depuis%20votre%20site." target="_blank" rel="noopener noreferrer" aria-label="Contacter DJELI FIL sur WhatsApp">WhatsApp ↗</a>
+  <style>
+    .whatsapp-float{position:fixed;right:22px;bottom:22px;z-index:30;display:inline-flex;align-items:center;gap:8px;padding:14px 18px;border-radius:999px;background:#1f9d62;color:#fff;font-size:13px;font-weight:700;box-shadow:0 8px 28px rgba(0,0,0,.2);transition:.2s}
+    .whatsapp-float:hover{transform:translateY(-3px);background:#178653}
+    @media(max-width:640px){.whatsapp-float{right:14px;bottom:14px;padding:12px 15px}}
+  </style>
   <script>
     const toggle=document.querySelector('.menu-toggle');const links=document.querySelector('.nav-links');
     toggle.addEventListener('click',()=>{const open=links.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));toggle.textContent=open?'×':'☰'});
