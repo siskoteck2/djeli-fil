@@ -23,7 +23,40 @@
     @media(max-width:850px){.nav-links{gap:18px}.hero-grid{gap:25px}.hero-art{min-height:300px}.services{grid-template-columns:repeat(2,1fr)}.portfolio-grid{grid-template-columns:1fr 1fr}.about-grid{gap:45px}.steps{grid-template-columns:repeat(2,1fr)}}
     @media(max-width:640px){.container{width:min(100% - 36px,1160px)}.nav{height:70px}.menu-toggle{display:block}.nav-links{display:none;position:absolute;top:70px;left:0;right:0;background:var(--navy);padding:22px 24px 28px;flex-direction:column;align-items:stretch;gap:0;border-top:1px solid var(--line)}.nav-links.open{display:flex}.nav-links a{padding:14px 0;border-bottom:1px solid var(--line)}.nav-links .nav-cta{margin-top:16px;text-align:center}.hero{padding:76px 0 66px}.hero-grid{grid-template-columns:1fr;gap:35px}.hero-copy{font-size:15px}.hero-art{min-height:270px}.emblem{width:250px}.art-caption{bottom:-3px}.hero-actions{gap:18px;flex-wrap:wrap}.trust-inner{padding:22px 0;display:grid;grid-template-columns:1fr 1fr;gap:18px}.trust-label{grid-column:1/-1}.trust-item{font-size:11px}.section{padding:76px 0}.section-head{margin-bottom:32px}.services{grid-template-columns:1fr}.portfolio-grid{grid-template-columns:1fr}.service-card{min-height:0;padding:25px}.about-grid{grid-template-columns:1fr;gap:35px}.about-visual{min-height:300px}.values{gap:16px}.steps{grid-template-columns:1fr 1fr;gap:28px 18px}.contact-panel{padding:36px 26px;align-items:flex-start;flex-direction:column}.footer-inner{align-items:flex-start;flex-direction:column}.footer-links{flex-wrap:wrap}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
-  </style>
+  
+/* Direction artistique : studio éditorial, pas de décor générique */
+:focus-visible{outline:3px solid #d7ad5b;outline-offset:4px}
+.hero:before,.hero:after{display:none}
+.hero{padding:86px 0 78px}
+.hero-grid{grid-template-columns:1.25fr .75fr;gap:8vw}
+.hero-art{min-height:330px}
+.emblem{width:min(280px,100%);border-radius:0;border-width:1px 0;transform:rotate(-8deg)}
+.emblem:before{inset:18px;border-radius:0;transform:rotate(16deg)}
+.emblem:after{inset:40px;border-radius:0;transform:rotate(-12deg);border-style:solid}
+.orbit{width:8px;height:8px;box-shadow:none}
+.art-caption{letter-spacing:.12em}
+.trust-inner{justify-content:flex-start;gap:clamp(18px,4vw,58px)}
+.trust-item i{background:#a47b32}
+.services{gap:0;border-top:1px solid #e5e1d8;border-left:1px solid #e5e1d8}
+.service-card{border:0;border-right:1px solid #e5e1d8;border-bottom:1px solid #e5e1d8;border-radius:0;box-shadow:none;min-height:245px}
+.service-card:hover{transform:none;background:#fbfaf7;box-shadow:none}
+.service-icon{border-radius:0;background:transparent;border-bottom:1px solid #d8c49d}
+.portfolio-grid{gap:26px}
+.project-card{border-radius:0;box-shadow:none}
+.project-card:hover{transform:translateY(-2px);box-shadow:none}
+.project-art{height:230px;padding:0;border-radius:0}
+.project-art:before{display:none}
+.project-art.cafe{background:linear-gradient(0deg,#17251d33,#17251d08),url('https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1000&q=85') center/cover}
+.project-art.shop{background:linear-gradient(0deg,#17251d22,#17251d05),url('https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1000&q=85') center/cover}
+.project-art.services{background:linear-gradient(0deg,#17251d22,#17251d05),url('https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1000&q=85') center/cover}
+.mock-window{display:none}
+.project-meta{padding:20px 0}
+.about-visual{border-radius:0}
+.about-visual:before{border-radius:0;transform:rotate(45deg);box-shadow:none}
+.contact-panel{border-radius:0}
+@media(max-width:640px){.hero{padding:68px 0 58px}.hero-grid{grid-template-columns:1fr}.emblem{width:220px}.trust-inner{gap:14px}.service-card{min-height:0}.project-art{height:205px}}
+
+</style>
 </head>
 <body>
   <header class="site-header">
@@ -42,9 +75,9 @@
     <section class="hero" id="accueil">
       <div class="container hero-grid">
         <div>
-          <div class="eyebrow">L'ambition prend forme</div>
+          <div class="eyebrow">Studio digital · Abidjan</div>
           <h1>Le digital,<br><em>avec du sens.</em></h1>
-          <p class="hero-copy">Nous aidons les entrepreneurs et les organisations à construire une présence digitale claire, crédible et utile. Des idées bien pensées, des expériences bien conçues.</p>
+          <p class="hero-copy">Nous concevons des sites vitrines et des identités visuelles pour les petites entreprises, les commerces et les indépendants. Chaque projet part de votre activité, de vos clients et de ce que votre site doit leur permettre de faire.</p>
           <div class="hero-actions"><a class="button" href="#contact">Démarrer un projet <span>↗</span></a><a class="text-link" href="#services">Découvrir nos services <span>→</span></a></div>
         </div>
         <div class="hero-art" aria-label="Emblème géométrique de DJELI FIL">
