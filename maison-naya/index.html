@@ -26,6 +26,35 @@ footer{background:#292820;color:#f5f0e8;padding:34px 0}.foot{display:flex;justif
 @media(max-width:850px){.products{grid-template-columns:repeat(2,1fr)}.hero-copy{padding:70px 34px}.story-grid{gap:40px}.hero,.hero-photo{min-height:520px}}
 @media(max-width:600px){.wrap{width:calc(100% - 36px)}.nav{height:68px}.menu{display:block}.navlinks{display:none;position:absolute;top:68px;left:0;right:0;background:var(--paper);padding:16px 22px 24px;flex-direction:column;align-items:stretch;gap:0;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.navlinks a{padding:13px 0;border-bottom:1px solid var(--line)}.navlinks .nav-cta{margin-top:12px;text-align:center}.hero{grid-template-columns:1fr}.hero-copy{padding:64px 24px}.hero-photo{min-height:390px}.intro{padding:62px 0 42px}.shop{padding:20px 0 70px}.shop-head{align-items:flex-start;flex-direction:column}.products{gap:18px 12px}.product-info h3{font-size:15px}.story{padding:65px 0}.story-grid{grid-template-columns:1fr;gap:30px}.story-image{height:330px;order:2}.value-grid{grid-template-columns:1fr;gap:32px}.cta{padding:68px 0}.foot{flex-direction:column;align-items:flex-start}.modal-card{grid-template-columns:1fr;max-height:90vh;overflow:auto}.modal-card img{height:220px;min-height:0}.modal-copy{padding:24px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+
+/* Maison Naya : direction éditoriale, matières et objets en premier */
+:focus-visible{outline:3px solid var(--clay);outline-offset:3px}
+.demo-bar{letter-spacing:.07em;text-transform:none;background:#4f5942}
+header{backdrop-filter:none;background:var(--paper)}
+.hero{grid-template-columns:.92fr 1.08fr;min-height:620px}
+.hero-copy{padding-top:75px;padding-bottom:75px}
+.hero-photo{min-height:620px;background-position:center 55%}
+.shop{padding-top:10px}
+.shop-head{align-items:end}
+.products{grid-template-columns:repeat(4,minmax(0,1fr));gap:34px 20px}
+.product-img{aspect-ratio:4/4.7}
+.product-img img{transition:transform .35s}
+.product:hover .product-img img{transform:scale(1.025)}
+.tag{letter-spacing:.04em}
+.product-info{padding:15px 0}
+.product-info h3{font-size:18px}
+.detail{font-size:11px}
+.story{background:#e9e3d8}
+.story-image{height:520px}
+.value-grid{gap:0;text-align:left}
+.value-grid article{padding:0 24px;border-left:1px solid #d8cfc1}
+.value-grid article:first-child{border-left:0;padding-left:0}
+.value-grid p{margin:0;max-width:280px}
+.value-icon{font-size:18px}
+.modal-card{border-radius:0}
+@media(max-width:850px){.hero{min-height:520px}.hero-photo{min-height:520px}.products{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.hero{grid-template-columns:1fr}.hero-copy{padding:58px 24px}.hero-photo{min-height:390px}.products{gap:24px 13px}.story-image{height:340px}.value-grid{gap:25px}.value-grid article{border-left:0;border-top:1px solid #d8cfc1;padding:22px 0 0}.value-grid article:first-child{border-top:0;padding-top:0}}
+
 </style>
 </head>
 <body>
