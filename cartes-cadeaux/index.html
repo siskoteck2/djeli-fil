@@ -19,6 +19,49 @@
 @media(max-width:900px){.products-layout{grid-template-columns:1fr}.cart-panel{position:static;max-width:none}.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.cart-panel{order:2}.hero-art img{height:120px}}
 @media(max-width:650px){.head-inner{flex-wrap:wrap;gap:12px;padding:13px 0}.brand{font-size:21px}.search{order:3;flex-basis:100%}.head-actions{margin-left:auto}.nav-inner{gap:19px}.hero{grid-template-columns:1fr}.hero-copy{padding:27px 24px 8px}.hero-art{min-height:130px}.hero-art img{height:112px}.trust{grid-template-columns:1fr}.trust-item{padding:11px 15px}.catalogue-head{align-items:start;flex-direction:column}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.product-art{height:132px}.product-art img{height:105px}.rate{align-items:flex-start;flex-direction:column}.rate small{display:block;margin:4px 0 0}.steps{grid-template-columns:1fr}.footer-in{align-items:flex-start;flex-direction:column}}
 @media(max-width:390px){.grid{grid-template-columns:1fr}.product-art{height:160px}.product-art img{height:132px}.head-actions{gap:8px}.head-actions a:first-child{display:none}}
+
+/* Nouvelle direction artistique CV2T STORE */
+:root{--bg:#0d1018;--ink:#f5f6fa;--muted:#a5adbd;--dark:#101522;--dark2:#1a2030;--orange:#ff9d3d;--line:#2b3344;--green:#20a66a}
+body{background:radial-gradient(ellipse at 12% 0%,#222d48 0,transparent 38%),#0d1018;color:#f5f6fa;font-family:Inter,Arial,sans-serif}
+.promo{background:#080b12;color:#cbd2df;padding:11px;font-size:11px}
+.header{background:rgba(13,16,24,.96);border-bottom:1px solid #293248}
+.brand{font-size:26px;letter-spacing:-1.6px}.brand span{color:#ff9d3d}
+.search input{background:#1b2231;border:1px solid #303b51;border-radius:9px;padding:14px 17px}
+.cart-link,.hero-btn{background:linear-gradient(135deg,#ffb04d,#ff7c32);border-radius:8px;box-shadow:0 8px 24px #ff8a242c}
+.navline{background:#151b29;border-bottom:1px solid #2a3345}.nav-inner{min-height:49px}.nav-inner a{font-size:12px;padding:16px 0}
+.hero{margin:26px auto 20px;min-height:330px;border-radius:18px;background:radial-gradient(circle at 80% 30%,#7045a7 0,transparent 32%),linear-gradient(115deg,#1c2942,#222039 62%,#432a3b);box-shadow:0 22px 60px #0005}
+.hero-copy{padding:44px 48px}.tag{font-size:10px;color:#ffc17f}.hero h1{font-size:clamp(36px,5vw,58px);letter-spacing:-2.8px;line-height:.99;max-width:560px}.hero p{font-size:14px;color:#d0d5e1;max-width:480px}.hero-btn{padding:15px 20px;font-size:12px}
+.hero-art:before{width:300px;height:300px;border-color:#ffffff2b;box-shadow:0 0 0 40px #ffffff0b,0 0 0 80px #ffffff08}
+.hero-art img{width:25%;max-width:132px;height:180px;object-fit:cover;border-radius:9px;box-shadow:0 18px 35px #0007;transition:transform .3s}
+.hero-art img:hover{transform:translateY(-12px) rotate(-2deg)}
+.trust{background:#293247;border:1px solid #2e3a51;border-radius:12px;gap:1px}
+.trust-item{background:#171e2c;color:#f5f6fa;padding:18px 20px}.trust small{color:#aab3c3}
+.trust-icon{background:#392c36;color:#ffad62}
+.rate{background:#171e2c;border:1px solid #303b50;border-radius:11px;color:#fff;padding:16px 20px}.rate small{color:#aab3c3}.rate em{background:#3a2b27;color:#ffc080;border-radius:7px}
+.catalogue{padding:48px 0 56px}.catalogue-head h2{font-size:30px;color:#fff}.catalogue-head p{color:#aab3c3}.kicker{color:#ffad62}
+.filter{background:#171e2c;border:1px solid #303b50;color:#cbd2df;border-radius:7px;padding:11px 16px}.filter.active,.filter:hover{background:#ff963a;border-color:#ff963a;color:#151821}
+.products-layout{gap:20px}.grid{gap:16px}
+.product{background:#171e2c;border:1px solid #30394c;border-radius:12px;color:#fff;overflow:hidden;box-shadow:0 9px 26px #0002;transition:transform .25s,box-shadow .25s,border-color .25s;animation:cardIn .5s both}
+.product:hover{transform:translateY(-7px);border-color:#ff9d3d;box-shadow:0 18px 35px #0005}
+.product-art{height:190px;padding:0;background:#222b3c;overflow:hidden;position:relative}
+.product-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;filter:none;transition:transform .45s}
+.product:hover .product-art img{transform:scale(1.06)}
+.region{z-index:2;left:12px;top:12px;background:#fff;color:#17191f;border-radius:5px;padding:6px 9px;box-shadow:0 3px 12px #0003}
+.product-body{padding:16px}.product h3{font-size:16px;color:#fff}.kind{color:#ffb46f}.product p{font-size:11px;color:#b0b8c8;min-height:34px}
+.choose{border-color:#30394c}.choose label{color:#dce1eb}.choose select{background:#111724;border:1px solid #3a465c;color:#fff;border-radius:7px;padding:11px}
+.price-line strong{font-size:19px;color:#fff}.price-line span{color:#9da7b9}
+.add{background:linear-gradient(135deg,#ffb04d,#ff7c32);border-radius:7px;padding:13px;font-size:11px;transition:filter .2s,transform .2s}.add:hover{filter:brightness(1.1);transform:translateY(-1px)}
+.cart-panel{background:#171e2c;border:1px solid #303b50;border-radius:12px;color:#fff;box-shadow:0 12px 32px #0003}
+.cart-title{border-color:#303b50}.cart-title span{background:#2b3548;color:#fff}.empty{color:#aab3c3}
+.items li{border-color:#303b50}.items li small{color:#aab3c3}.total{border-top:1px solid #303b50;color:#e8ebf2}.total strong{color:#ffb36c}
+.field label{color:#dce1eb}.field input{background:#101724;border:1px solid #39455b;color:#fff;border-radius:7px}.region-fixed{background:#242e40;color:#e3e8f2}
+.checkout{background:linear-gradient(135deg,#1ab879,#138451);border-radius:7px;padding:14px}.fine{color:#9da7b9}
+.step{background:#171e2c;border:1px solid #303b50;border-radius:11px;color:#fff;padding:20px}.step h3{color:#fff}.step p{color:#aab3c3}
+.footer{background:#080b12;border-top:1px solid #293247}.footer p{color:#aab3c3}
+@keyframes cardIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:650px){.hero{min-height:0;border-radius:13px}.hero-copy{padding:30px 24px 8px}.hero h1{font-size:39px}.hero-art{min-height:155px}.hero-art img{height:115px;width:23%}.product-art{height:165px}.catalogue{padding:36px 0}.catalogue-head h2{font-size:25px}}
+@media(max-width:390px){.product-art{height:185px}}
+
 </style>
 </head>
 <body>
