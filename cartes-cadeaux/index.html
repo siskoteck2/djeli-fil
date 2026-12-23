@@ -67,6 +67,29 @@ body{background:radial-gradient(ellipse at 12% 0%,#222d48 0,transparent 38%),#0d
 
 
 
+/* Navigation mobile et zones tactiles */
+@media(max-width:650px){
+  .navline{position:sticky;top:0;z-index:25;box-shadow:0 7px 18px #0003}
+  .nav-inner{width:100%;padding:0 4%;gap:8px;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .nav-inner::-webkit-scrollbar{display:none}
+  .nav-inner a{flex:0 0 auto;min-height:48px;padding:0 11px;display:flex;align-items:center;justify-content:center;border-radius:7px}
+  .nav-inner a:active{background:#29364b;color:#ffbd80}
+  #catalogue,#panier{scroll-margin-top:62px}
+  .filters{flex-wrap:nowrap;overflow-x:auto;overscroll-behavior-x:contain;padding:2px 1px 8px;scrollbar-width:none}
+  .filters::-webkit-scrollbar{display:none}
+  .filter{flex:0 0 auto;min-height:40px}
+  .product{min-width:0}
+  .product-body{padding:13px}
+  .choose select,.add{min-height:44px}
+  .cart-panel{scroll-margin-top:65px}
+}
+@media(max-width:390px){
+  .nav-inner{gap:4px}
+  .nav-inner a{padding:0 9px;font-size:11px}
+  .filters{gap:6px}
+  .filter{padding:9px 12px}
+}
+
 /* Repli visuel si une image produit distante ne se charge pas */
 .product-art.image-missing{background:radial-gradient(circle at 50% 35%,#35435b 0,#202a3b 62%,#171e2c 100%)}
 .art-fallback{position:absolute;inset:0;display:grid;place-items:center;padding:20px;text-align:center;color:#fff;font-size:clamp(17px,2vw,23px);font-weight:900;letter-spacing:-.6px}
@@ -111,7 +134,7 @@ body{background:radial-gradient(ellipse at 12% 0%,#222d48 0,transparent 38%),#0d
 <div class="head-actions"><a href="https://wa.me/2250545595262" target="_blank" rel="noopener">Aide & contact</a><a class="cart-link" href="#panier">Mon panier <span id="head-count">0</span></a></div>
 </div></header>
 <a class="mobile-cart" id="mobile-cart" href="#panier" aria-label="Voir le panier"><span id="mobile-cart-label">Voir mon panier · 0 article</span><span id="mobile-cart-total">0 F CFA&nbsp; →</span></a>
-<nav class="navline"><div class="nav-inner"><a href="#catalogue">Toutes les cartes</a><a href="#catalogue" data-nav="gaming">Gaming</a><a href="#catalogue" data-nav="console">Consoles</a><a href="#catalogue" data-nav="apps">Applications</a><a href="#panier">Commander</a></div></nav>
+<nav class="navline" aria-label="Navigation principale"><div class="nav-inner"><a href="#catalogue">Toutes les cartes</a><a href="#catalogue" data-nav="gaming">Gaming</a><a href="#catalogue" data-nav="console">Consoles</a><a href="#catalogue" data-nav="apps">Applications</a><a href="#panier">Commander</a></div></nav>
 <main class="wrap">
 <section class="hero"><div class="hero-copy"><div class="tag">La boutique des joueurs et du digital</div><h1>Vos cartes cadeaux. Vos univers.</h1><p>Retrouvez les cartes Google Play, Apple, Steam, PlayStation, Xbox et Nintendo. Choisissez votre montant en euros et commandez simplement sur WhatsApp.</p><a class="hero-btn" href="#catalogue">Explorer les cartes cadeaux&nbsp; →</a></div><div class="hero-art">
 <img src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22720%22%20height%3D%22460%22%20viewBox%3D%220%200%20720%20460%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20stop-color%3D%22%23fff%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23e9edf3%22%2F%3E%3C%2FlinearGradient%3E%3ClinearGradient%20id%3D%22p%22%3E%3Cstop%20stop-color%3D%22%234285f4%22%2F%3E%3Cstop%20offset%3D%22.35%22%20stop-color%3D%22%2334a853%22%2F%3E%3Cstop%20offset%3D%22.68%22%20stop-color%3D%22%23fbbc04%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23ea4335%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22720%22%20height%3D%22460%22%20rx%3D%2228%22%20fill%3D%22%23202632%22%2F%3E%3Crect%20x%3D%22150%22%20y%3D%2245%22%20width%3D%22420%22%20height%3D%22370%22%20rx%3D%2222%22%20fill%3D%22url(%23g)%22%2F%3E%3Cpath%20d%3D%22M255%20170%20L255%20292%20Q255%20306%20269%20298%20L381%20238%20Q396%20230%20381%20222%20L269%20162%20Q255%20154%20255%20170Z%22%20fill%3D%22url(%23p)%22%2F%3E%3Ctext%20x%3D%22360%22%20y%3D%22350%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2235%22%20font-weight%3D%22700%22%20fill%3D%22%23252a33%22%3EGoogle%20Play%3C%2Ftext%3E%3Ctext%20x%3D%22360%22%20y%3D%22385%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2216%22%20fill%3D%22%23687080%22%3ECARTE%20CADEAU%20%C2%B7%20EUROPE%3C%2Ftext%3E%3C%2Fsvg%3E" alt="Carte Google Play">
