@@ -98,6 +98,22 @@
  .extra-list>div strong{max-width:46%;font-size:11px}
  .price-note{max-width:100%;overflow-wrap:anywhere}
 }
+
+/* Audit complémentaire : éviter les débordements dans les grilles et textes mobiles */
+.hero-grid>*,.intro-grid>*,.studio-grid>*,.contact-row>*,.price-groups>*,.price-card,
+.price-group-label,.price-group-label>div,.pricing-intro,.pricing-terms,.project-meta{min-width:0}
+.price-group-label>div{overflow-wrap:anywhere}
+.price-card h3,.price-card li,.pricing-intro p,.pricing-terms,.studio-copy p,.contact p{overflow-wrap:break-word}
+@media(max-width:620px){
+ .price-group-label{align-items:flex-start;gap:12px}
+ .price-group-label strong{font-size:17px}
+ .price{font-size:clamp(24px,7vw,29px);overflow-wrap:anywhere}
+ .pricing-terms{padding:18px;overflow-wrap:anywhere}
+ .studio-note{padding:26px}
+ .studio-note strong{font-size:clamp(28px,8vw,34px)}
+ .contact-row{width:100%}
+ .contact-row>div{max-width:100%}
+}
 </style></head><body id="top">
 <div class="topline"><div class="wrap"><span>STUDIO DIGITAL INDÉPENDANT</span><span>ABIDJAN · CÔTE D’IVOIRE</span></div></div>
 <header class="header"><div class="wrap nav"><a class="brand" href="#accueil"><span class="mark">D.</span><span>DJELI FIL<small>STRATÉGIE · DESIGN · NUMÉRIQUE</small></span></a><button class="toggle" aria-label="Ouvrir le menu" aria-controls="site-menu" aria-expanded="false">☰</button><nav class="links" id="site-menu"><a href="#expertises">Expertises</a><a href="#tarifs">Tarifs</a><a href="#projets">Projets</a><a href="#studio">Le studio</a><a class="contact-link" href="#contact">Parler d’un projet ↗</a></nav></div></header>
@@ -108,7 +124,8 @@
 <article class="price-card"><small>WEB · PRÉSENCE EN LIGNE</small><h3>Site Essentiel</h3><div class="price">75 000 F CFA</div><div class="period">Tarif de départ · paiement unique</div><ul><li>Jusqu’à 3 pages</li><li>Adaptation mobile</li><li>Bouton WhatsApp et contact</li><li>Formulaire simple</li></ul><a class="price-link" href="https://wa.me/2250707249678?text=Bonjour%20DJELI%20FIL%2C%20je%20souhaite%20un%20devis%20pour%20un%20Site%20Essentiel.">Demander un devis ↗</a></article>
 <article class="price-card featured"><div class="recommended">Le plus demandé</div><small>WEB · OFFRE ENTREPRISE</small><h3>Site Professionnel</h3><div class="price">150 000 F CFA</div><div class="period">Tarif de départ · paiement unique</div><ul><li>Jusqu’à 7 pages</li><li>Design adapté à votre activité</li><li>Référencement naturel de base</li><li>Galerie, services et contact</li></ul><a class="price-link" href="https://wa.me/2250707249678?text=Bonjour%20DJELI%20FIL%2C%20je%20souhaite%20un%20devis%20pour%20un%20Site%20Professionnel.">Demander un devis ↗</a></article>
 <article class="price-card"><small>WEB · COMMERCE</small><h3>Boutique en ligne</h3><div class="price">250 000 F CFA</div><div class="period">Tarif de départ · paiement unique</div><ul><li>Catalogue de produits</li><li>Panier et parcours de commande</li><li>Gestion des produits</li><li>Formation à la prise en main</li></ul><a class="price-link" href="https://wa.me/2250707249678?text=Bonjour%20DJELI%20FIL%2C%20je%20souhaite%20un%20devis%20pour%20une%20boutique%20en%20ligne.">Demander un devis ↗</a></article>
-<div class="price-group-label"><span>02</span><div><strong>Communication digitale</strong><small>Une présence régulière et cohérente sur les réseaux.</small></div></div>\n<article class="price-card"><small>COMMUNICATION · DÉMARRAGE</small><h3>Pack Présence</h3><div class="price">35 000 F CFA</div><div class="period">Par mois</div><ul><li>8 publications mensuelles</li><li>Création des visuels</li><li>Calendrier éditorial</li><li>Une plateforme sociale</li></ul><a class="price-link" href="https://wa.me/2250707249678?text=Bonjour%20DJELI%20FIL%2C%20je%20souhaite%20le%20Pack%20Presence.">Choisir ce pack ↗</a></article>
+<div class="price-group-label"><span>02</span><div><strong>Communication digitale</strong><small>Une présence régulière et cohérente sur les réseaux.</small></div></div>
+<article class="price-card"><small>COMMUNICATION · DÉMARRAGE</small><h3>Pack Présence</h3><div class="price">35 000 F CFA</div><div class="period">Par mois</div><ul><li>8 publications mensuelles</li><li>Création des visuels</li><li>Calendrier éditorial</li><li>Une plateforme sociale</li></ul><a class="price-link" href="https://wa.me/2250707249678?text=Bonjour%20DJELI%20FIL%2C%20je%20souhaite%20le%20Pack%20Presence.">Choisir ce pack ↗</a></article>
 <article class="price-card"><small>COMMUNICATION · DÉVELOPPEMENT</small><h3>Pack Croissance</h3><div class="price">65 000 F CFA</div><div class="period">Par mois</div><ul><li>12 publications et 4 stories</li><li>Deux plateformes sociales</li><li>Suivi des commentaires</li><li>Bilan mensuel</li></ul><a class="price-link" href="https://wa.me/2250707249678?text=Bonjour%20DJELI%20FIL%2C%20je%20souhaite%20le%20Pack%20Croissance.">Choisir ce pack ↗</a></article>
 <article class="price-card"><small>COMMUNICATION · ACCOMPAGNEMENT</small><h3>Pack Premium</h3><div class="price">100 000 F CFA</div><div class="period">Par mois</div><ul><li>16 publications et 8 stories</li><li>Deux plateformes sociales</li><li>Vidéos courtes simples</li><li>Modération et rapport mensuel</li></ul><a class="price-link" href="https://wa.me/2250707249678?text=Bonjour%20DJELI%20FIL%2C%20je%20souhaite%20le%20Pack%20Premium.">Choisir ce pack ↗</a></article>
 </div>
