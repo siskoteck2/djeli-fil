@@ -67,6 +67,20 @@ body{background:radial-gradient(ellipse at 12% 0%,#222d48 0,transparent 38%),#0d
 
 
 
+/* Informations d'achat et FAQ */
+.faq{padding:8px 0 42px}
+.faq-heading{margin-bottom:17px}
+.faq-heading h2{font-size:25px;letter-spacing:-.8px;margin:6px 0}
+.faq-heading>p{font-size:11px;color:#aab3c3;margin:0}
+.faq-list{display:grid;gap:9px}
+.faq-item{background:#171e2c;border:1px solid #303b50;border-radius:9px;padding:0 17px;color:#fff}
+.faq-item summary{cursor:pointer;list-style:none;position:relative;padding:16px 28px 16px 0;font-size:12px;font-weight:800}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary:after{content:"+";position:absolute;right:0;top:13px;color:#ffb36c;font-size:20px;font-weight:500}
+.faq-item[open] summary:after{content:"−"}
+.faq-item p{font-size:11px;line-height:1.7;color:#b5bece;margin:0;padding:0 0 16px;max-width:850px}
+@media(max-width:650px){.faq{padding:0 0 32px}.faq-heading h2{font-size:23px}.faq-item{padding:0 14px}.faq-item summary{font-size:11px;line-height:1.5}}
+
 /* Navigation mobile et zones tactiles */
 @media(max-width:650px){
   .navline{position:sticky;top:0;z-index:25;box-shadow:0 7px 18px #0003}
@@ -154,6 +168,15 @@ body{background:radial-gradient(ellipse at 12% 0%,#222d48 0,transparent 38%),#0d
 <aside class="cart-panel" id="panier"><div class="cart-title"><strong>Votre panier</strong><span id="count" aria-live="polite">0 article</span></div><div class="empty" id="empty">Votre panier est vide. Sélectionnez une carte pour commencer.</div><ul class="items" id="items"></ul><p class="cart-feedback" id="cart-feedback" role="status" aria-live="polite"></p><div class="total"><span>Total estimé</span><strong id="total" aria-live="polite">0 F CFA</strong></div>
 <div class="fields"><div class="field"><label for="contact">Votre prénom</label><input id="contact" placeholder="Votre prénom" autocomplete="given-name"></div><div class="field"><label for="region">Région des cartes</label><input class="region-fixed" id="region" value="Europe" readonly></div><div class="field"><label for="note">Précision (facultatif)</label><input id="note" placeholder="Votre précision"></div></div>
 <button class="checkout" id="checkout">Commander sur WhatsApp&nbsp; ↗</button><p class="fine">Aucun paiement sur le site. Le panier transmet votre demande à WhatsApp. La disponibilité et les modalités sont confirmées avant règlement. Cartes destinées aux comptes de région Europe.</p></aside></div></section>
+<section class="faq" id="informations">
+  <div class="faq-heading"><div class="kicker">Avant de commander</div><h2>Les informations utiles</h2><p>Quelques réponses pour commander en toute clarté.</p></div>
+  <div class="faq-list">
+    <details class="faq-item"><summary>Les cartes sont-elles compatibles avec tous les comptes ?</summary><p>Non. Le catalogue proposé concerne les cartes de région Europe. Vérifiez que la région de votre compte correspond bien à cette zone avant de commander.</p></details>
+    <details class="faq-item"><summary>Comment le prix en F CFA est-il calculé ?</summary><p>Le montant en euros est multiplié par le taux indiqué sur la fiche : 700 F CFA par euro pour Google Play, Apple et les consoles, et 800 F CFA par euro pour Steam.</p></details>
+    <details class="faq-item"><summary>Dois-je payer directement sur le site ?</summary><p>Non. Le site ne collecte aucun paiement. Votre panier est transmis sur WhatsApp ; l'équipe confirme d'abord la disponibilité et les modalités de règlement.</p></details>
+    <details class="faq-item"><summary>Ma commande est-elle confirmée dès l'envoi du message ?</summary><p>Non. L'envoi du panier constitue une demande de commande. Attendez la confirmation de disponibilité et les instructions de l'équipe avant tout règlement.</p></details>
+  </div>
+</section>
 <section class="steps"><article class="step"><b>01 · CHOISISSEZ</b><h3>Sélectionnez votre carte</h3><p>Choisissez la plateforme et la valeur en euros qui vous convient.</p></article><article class="step"><b>02 · COMMANDEZ</b><h3>Envoyez votre panier</h3><p>Le total en francs CFA est calculé automatiquement et transmis sur WhatsApp.</p></article><article class="step"><b>03 · CONFIRMEZ</b><h3>Finalisez avec notre équipe</h3><p>Nous vérifions le stock et vous communiquons les modalités de règlement.</p></article></section>
 </main>
 <footer class="footer"><div class="wrap footer-in"><div><a class="brand" href="#" style="color:#fff">CV2T <span>STORE</span></a><p>Cartes cadeaux digitales · Abidjan, Côte d’Ivoire</p></div><a href="https://wa.me/2250545595262" target="_blank" rel="noopener">WhatsApp : 05 45 59 52 62 ↗</a></div></footer>
