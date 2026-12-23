@@ -188,6 +188,9 @@ body{background:radial-gradient(ellipse at 12% 0%,#222d48 0,transparent 38%),#0d
 
 /* Accès aux pages dédiées par plateforme */
 .seo-categories{padding:8px 0 12px}.seo-categories h2{font-size:21px;margin:7px 0 14px}.seo-category-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.seo-category-link{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 15px;background:#171e2c;border:1px solid #303b50;border-radius:9px;color:#f5f6fa;font-size:12px;font-weight:800;transition:border-color .2s,transform .2s}.seo-category-link:hover{border-color:#ff9d3d;transform:translateY(-2px)}.seo-category-link span:last-child{color:#ffb36c;font-size:16px}@media(max-width:650px){.seo-category-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.seo-category-link{padding:13px 11px;font-size:11px}}
+
+/* Contenu SEO local : informations utiles en texte indexable */
+.local-seo{margin:0 0 34px;padding:25px 27px;background:#171e2c;border:1px solid #303b50;border-radius:12px;color:#f5f6fa}.local-seo h2{font-size:clamp(21px,3vw,27px);letter-spacing:-.6px;margin:8px 0 12px}.local-seo h3{font-size:15px;margin:22px 0 7px}.local-seo p{font-size:12px;line-height:1.8;color:#b7c0d0;margin:10px 0;max-width:1000px}.local-seo a{color:#ffc080;text-decoration:underline;text-underline-offset:3px}.local-seo a:hover{color:#fff}@media(max-width:650px){.local-seo{padding:20px 17px}.local-seo p{font-size:11px}}
 </style>
 </head>
 <body>
@@ -212,6 +215,14 @@ body{background:radial-gradient(ellipse at 12% 0%,#222d48 0,transparent 38%),#0d
 </section>
 <div class="rate"><div><strong>Google Play, Apple, consoles : 700 F CFA / € · Steam : 800 F CFA / €</strong><small>Conversion appliquée selon la plateforme</small></div><em>Valeur minimum : 10 € · Nintendo : 15 €</em></div>
 <section class="seo-categories" aria-labelledby="seo-categories-title" id="seo-categories"><div class="kicker">Explorer par marque</div><h2 id="seo-categories-title">Nos cartes cadeaux par plateforme</h2><div class="seo-category-grid"><a class="seo-category-link" href="google-play/"><span>Google Play</span><span>→</span></a><a class="seo-category-link" href="apple/"><span>Apple / App Store</span><span>→</span></a><a class="seo-category-link" href="steam/"><span>Steam</span><span>→</span></a><a class="seo-category-link" href="playstation/"><span>PlayStation</span><span>→</span></a><a class="seo-category-link" href="xbox/"><span>Xbox</span><span>→</span></a><a class="seo-category-link" href="nintendo/"><span>Nintendo</span><span>→</span></a></div></section>
+<section class="local-seo" aria-labelledby="local-seo-title">
+  <div class="kicker">CV2T STORE · Côte d’Ivoire</div>
+  <h2 id="local-seo-title">Acheter des cartes cadeaux en Côte d’Ivoire</h2>
+  <p>Vous recherchez une carte cadeau Google Play, Apple, Steam ou une recharge pour console en Côte d’Ivoire ? CV2T STORE vous permet de consulter un catalogue de cartes cadeaux digitales de région Europe depuis Abidjan et partout en Côte d’Ivoire. Choisissez une valeur en euros, visualisez son équivalent en francs CFA et transmettez votre demande à notre équipe sur WhatsApp.</p>
+  <p>Le catalogue comprend des cartes <a href="google-play/">Google Play Europe</a>, <a href="apple/">Apple et App Store Europe</a>, <a href="steam/">Steam Europe</a>, <a href="playstation/">PlayStation Network Europe</a>, <a href="xbox/">Xbox Europe</a> et <a href="nintendo/">Nintendo eShop Europe</a>. Les taux de conversion affichés dépendent de la plateforme : vérifiez toujours le montant présenté dans le catalogue avant de préparer votre panier.</p>
+  <h3>Comment commander votre carte cadeau ?</h3>
+  <p>Sélectionnez la plateforme et le montant souhaités, ajoutez la carte à votre panier puis envoyez votre demande via WhatsApp. CV2T STORE confirme la disponibilité et les modalités avant tout règlement. Aucun paiement n’est collecté directement sur ce site. Les cartes proposées sont destinées aux comptes de région Europe : vérifiez la région de votre compte avant de commander.</p>
+</section>
 <section class="catalogue" id="catalogue"><div class="catalogue-head"><div><div class="kicker">Sélection CV2T STORE</div><h2>Cartes cadeaux disponibles</h2></div><p>6 marques · Région Europe · Prix affichés en F CFA</p></div>
 <div class="filters"><button class="filter active" data-filter="all">Tout le catalogue</button><button class="filter" data-filter="gaming">Gaming</button><button class="filter" data-filter="console">Consoles</button><button class="filter" data-filter="apps">Applications</button></div>
 <div class="products-layout"><div class="grid" id="products"></div>
