@@ -185,6 +185,9 @@ body{background:radial-gradient(ellipse at 12% 0%,#222d48 0,transparent 38%),#0d
 .qty-controls button.remove{width:auto;height:auto;border:0;background:transparent;color:#ff987f;font-size:9px;padding:4px}
 .qty-controls span{min-width:12px;text-align:center;font-weight:900}
 .cart-feedback{min-height:16px;margin:8px 0 0;color:#8ee0b5;font-size:10px}
+
+/* Accès aux pages dédiées par plateforme */
+.seo-categories{padding:8px 0 12px}.seo-categories h2{font-size:21px;margin:7px 0 14px}.seo-category-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.seo-category-link{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 15px;background:#171e2c;border:1px solid #303b50;border-radius:9px;color:#f5f6fa;font-size:12px;font-weight:800;transition:border-color .2s,transform .2s}.seo-category-link:hover{border-color:#ff9d3d;transform:translateY(-2px)}.seo-category-link span:last-child{color:#ffb36c;font-size:16px}@media(max-width:650px){.seo-category-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.seo-category-link{padding:13px 11px;font-size:11px}}
 </style>
 </head>
 <body>
@@ -208,6 +211,7 @@ body{background:radial-gradient(ellipse at 12% 0%,#222d48 0,transparent 38%),#0d
 <div class="trust-item"><span class="trust-icon">↗</span><div><b>Commande directe</b><small>Votre panier envoyé sur WhatsApp</small></div></div>
 </section>
 <div class="rate"><div><strong>Google Play, Apple, consoles : 700 F CFA / € · Steam : 800 F CFA / €</strong><small>Conversion appliquée selon la plateforme</small></div><em>Valeur minimum : 10 € · Nintendo : 15 €</em></div>
+<section class="seo-categories" aria-labelledby="seo-categories-title" id="seo-categories"><div class="kicker">Explorer par marque</div><h2 id="seo-categories-title">Nos cartes cadeaux par plateforme</h2><div class="seo-category-grid"><a class="seo-category-link" href="google-play/"><span>Google Play</span><span>→</span></a><a class="seo-category-link" href="apple/"><span>Apple / App Store</span><span>→</span></a><a class="seo-category-link" href="steam/"><span>Steam</span><span>→</span></a><a class="seo-category-link" href="playstation/"><span>PlayStation</span><span>→</span></a><a class="seo-category-link" href="xbox/"><span>Xbox</span><span>→</span></a><a class="seo-category-link" href="nintendo/"><span>Nintendo</span><span>→</span></a></div></section>
 <section class="catalogue" id="catalogue"><div class="catalogue-head"><div><div class="kicker">Sélection CV2T STORE</div><h2>Cartes cadeaux disponibles</h2></div><p>6 marques · Région Europe · Prix affichés en F CFA</p></div>
 <div class="filters"><button class="filter active" data-filter="all">Tout le catalogue</button><button class="filter" data-filter="gaming">Gaming</button><button class="filter" data-filter="console">Consoles</button><button class="filter" data-filter="apps">Applications</button></div>
 <div class="products-layout"><div class="grid" id="products"></div>
