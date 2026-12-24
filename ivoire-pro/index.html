@@ -89,10 +89,10 @@
 .hero-grid > *:nth-child(2){animation-delay:.14s}
 @keyframes site-arrive{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
 .service, .step, .audience-card{transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease}
-.service, .step, .audience-card:hover{transform:translateY(-4px)}
+.service:hover, .step:hover, .audience-card:hover{transform:translateY(-4px)}
 .motion-ready .motion-reveal{opacity:0;transform:translateY(20px);transition:opacity .62s ease,transform .62s cubic-bezier(.2,.7,.2,1)}
 .motion-ready .motion-reveal.is-visible{opacity:1;transform:translateY(0)}
-@media(max-width:620px){.service, .step, .audience-card:hover{transform:none}}
+@media(max-width:620px){.service:hover, .step:hover, .audience-card:hover{transform:none}}
 @media(prefers-reduced-motion:reduce){
  .hero:after,.hero-grid > *,.service, .step, .audience-card,.motion-ready .motion-reveal{animation:none!important;transition:none!important;transform:none!important;opacity:1!important}
 }
