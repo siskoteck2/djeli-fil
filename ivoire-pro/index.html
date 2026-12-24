@@ -52,6 +52,34 @@
 .mission-point span{display:block;color:var(--muted);font-size:11px;line-height:1.8}
 @media(max-width:850px){.mission-grid{grid-template-columns:1fr;gap:24px}}
 @media(max-width:620px){.mission-points{grid-template-columns:1fr}.mission-point{padding:18px}}
+
+/* Audit mobile : cartes de services et contenus sans débordement */
+@media(max-width:620px){
+  .service-list{grid-template-columns:minmax(0,1fr)}
+  .service{grid-template-columns:36px minmax(0,1fr);column-gap:12px;min-width:0}
+  .service>div{min-width:0}
+  .service-link{
+    display:inline-flex;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:6px;
+    min-height:44px;
+    max-width:100%;
+    overflow-wrap:anywhere;
+  }
+  .service p,.faq-list summary,.faq-list details p,
+  .mission-point span,.audience-card span,.step p{overflow-wrap:anywhere}
+  .faq-grid,.faq-intro,.faq-list,.mission-grid,.mission-intro,
+  .mission-points,.mission-point,.audience-card,.step,
+  .contact-row>div,.foot>*{min-width:0;max-width:100%}
+  .contact .button{max-width:100%;white-space:normal;overflow-wrap:anywhere}
+}
+@media(max-width:380px){
+  .service{grid-template-columns:30px minmax(0,1fr);column-gap:10px}
+  .service-no{font-size:11px}
+  .service h3{font-size:16px}
+  .service-link{font-size:10px}
+}
 </style></head><body><a class="skip-link" href="#contenu">Aller au contenu</a>
 <header class="header"><div class="wrap nav"><a class="brand" href="#accueil"><span class="brand-mark">IP</span><span><strong>IVOIRE PRO</strong><small>APPUI & SERVICES AUX ENTREPRISES</small></span></a><button class="menu" type="button" aria-label="Ouvrir le menu" aria-controls="navigation-principale" aria-expanded="false">☰</button><nav class="links" id="navigation-principale"><a href="#services">Services</a><a href="#approche">Notre approche</a><a href="#methode">Méthode</a><a href="#cadre-mission">Cadre de mission</a><a href="#questions">FAQ</a><a href="#clients">Publics</a><a class="cta" href="#contact">Nous contacter ↗</a></nav></div></header>
 <main id="contenu"><section class="hero" id="accueil"><div class="wrap hero-grid"><div><div class="eyebrow">Des services pensés pour le quotidien des entreprises</div><h1>Votre activité mérite un appui fiable.</h1><p>Quand les tâches s’accumulent, il devient difficile de garder le cap. Ivoire Pro imagine un accompagnement pratique pour mieux organiser le travail, clarifier les priorités et avancer avec méthode.</p><div class="hero-actions"><a class="button" href="#contact">Présenter un besoin ↗</a><a class="plain-link" href="#services">Voir les services ↓</a></div></div><div class="hero-image"><div class="image-caption"><strong>Du concret, avec méthode.</strong><span>Un accompagnement qui commence par comprendre votre réalité.</span></div></div></div></section>
