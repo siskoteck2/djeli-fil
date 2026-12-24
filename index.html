@@ -114,6 +114,32 @@
  .contact-row{width:100%}
  .contact-row>div{max-width:100%}
 }
+
+/* Mobile audit: stable hero and pricing layout */
+@media(max-width:620px){
+ .hero:after{display:none}
+ .hero-grid{grid-template-columns:minmax(0,1fr);gap:28px;padding:68px 0 58px}
+ .hero-grid>*{min-width:0}
+ .hero h1{font-size:clamp(42px,12vw,60px);letter-spacing:-.045em;overflow-wrap:anywhere}
+ .hero p{font-size:14px}
+ .actions{gap:14px}
+ .actions .btn,.actions a{max-width:100%;overflow-wrap:anywhere}
+ .work-head,.contact-row{align-items:flex-start;flex-direction:column}
+ .work-head p{max-width:none}
+ .projects{grid-template-columns:minmax(0,1fr);gap:22px}
+ .project-visual,.project:first-child .project-visual{height:250px}
+ .studio-grid{grid-template-columns:minmax(0,1fr);gap:24px}
+ .studio-note{min-height:240px}
+ .contact-row>*{min-width:0;max-width:100%}
+ .contact h2{overflow-wrap:anywhere}
+}
+@media(max-width:380px){
+ .hero-grid{padding-top:54px}
+ .hero h1{font-size:clamp(38px,11.5vw,46px)}
+ .section{padding-left:0;padding-right:0}
+ .project-visual,.project:first-child .project-visual{height:215px}
+ .studio-note{padding:24px}
+}
 </style></head><body id="top">
 <div class="topline"><div class="wrap"><span>STUDIO DIGITAL INDÉPENDANT</span><span>ABIDJAN · CÔTE D’IVOIRE</span></div></div>
 <header class="header"><div class="wrap nav"><a class="brand" href="#accueil"><span class="mark">D.</span><span>DJELI FIL<small>STRATÉGIE · DESIGN · NUMÉRIQUE</small></span></a><button class="toggle" aria-label="Ouvrir le menu" aria-controls="site-menu" aria-expanded="false">☰</button><nav class="links" id="site-menu"><a href="#expertises">Expertises</a><a href="#tarifs">Tarifs</a><a href="#projets">Projets</a><a href="#studio">Le studio</a><a class="contact-link" href="#contact">Parler d’un projet ↗</a></nav></div></header>
