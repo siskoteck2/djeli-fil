@@ -48,6 +48,35 @@
  .modal-contact{display:flex;align-items:center;justify-content:center;min-height:46px;padding:12px 14px;text-align:center;line-height:1.4}
  .close{width:44px;height:44px;display:grid;place-items:center;z-index:2}
 }
+
+/* Catalogue mobile : prix et boutons empilés sans collision */
+.product,.product-info,.product-bottom{min-width:0}
+.product-info{display:flex;flex-direction:column;flex:1}
+.product-info h3,.product-info p,.product-bottom strong{max-width:100%;overflow-wrap:anywhere}
+@media(max-width:620px){
+  .products{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}
+  .product{display:flex;flex-direction:column}
+  .product-image{height:clamp(150px,45vw,190px)}
+  .product-bottom{flex-direction:column;align-items:flex-start;gap:7px;margin-top:10px}
+  .product-bottom strong{font-size:11px;line-height:1.5}
+  .detail{display:inline-flex;align-items:center;justify-content:flex-start;min-height:44px;padding:7px 2px}
+  .collection-status{line-height:1.5}
+  .contact a{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    max-width:100%;
+    min-height:46px;
+    white-space:normal;
+    line-height:1.45;
+    text-align:center;
+  }
+}
+@media(max-width:390px){
+  .products{grid-template-columns:minmax(0,1fr)}
+  .product-image{height:260px}
+  .product-bottom{flex-direction:row;align-items:center;justify-content:space-between;flex-wrap:wrap}
+}
 </style></head><body>
 <header class="header"><div class="wrap nav"><a class="brand" href="#accueil">MAISON NAYA<small>OBJETS · MATIÈRES · ART DE VIVRE</small></a><button class="menu" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="site-navigation">☰</button><nav class="navlinks" id="site-navigation"><a href="#collection">La collection</a><a href="#maison">La maison</a><a href="#contact">Contact</a><a class="contact-link" href="#contact">Découvrir l’univers ↗</a></nav></div></header>
 <main><section class="hero" id="accueil"><div class="hero-copy"><div class="eyebrow">Une maison, mille façons d’habiter</div><h1>Le beau<br>se cache dans<br><em>les détails.</em></h1><p>Des objets choisis pour leur matière, leur présence et la sensation qu’ils apportent à une pièce. Une invitation à composer un intérieur qui vous ressemble.</p><a class="hero-link" href="#collection">Explorer la collection ↓</a></div><div class="hero-image"><span>MAISON NAYA · CONCEPT STORE</span></div></section>
