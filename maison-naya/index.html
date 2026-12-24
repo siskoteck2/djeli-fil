@@ -29,6 +29,10 @@
 .product-image{background:#d7d0c2}
 .product-image img{aspect-ratio:4/5;object-fit:cover}
 .detail{min-height:36px}
+
+.modal-contact{display:inline-block;background:var(--forest);color:white;padding:12px 15px;font-size:10px;font-weight:700}
+.modal-contact:hover{background:var(--olive)}
+.product-info p{line-height:1.6}
 </style></head><body>
 <header class="header"><div class="wrap nav"><a class="brand" href="#accueil">MAISON NAYA<small>OBJETS · MATIÈRES · ART DE VIVRE</small></a><button class="menu" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="site-navigation">☰</button><nav class="navlinks" id="site-navigation"><a href="#collection">La collection</a><a href="#maison">La maison</a><a href="#contact">Contact</a><a class="contact-link" href="#contact">Découvrir l’univers ↗</a></nav></div></header>
 <main><section class="hero" id="accueil"><div class="hero-copy"><div class="eyebrow">Une maison, mille façons d’habiter</div><h1>Le beau<br>se cache dans<br><em>les détails.</em></h1><p>Des objets choisis pour leur matière, leur présence et la sensation qu’ils apportent à une pièce. Une invitation à composer un intérieur qui vous ressemble.</p><a class="hero-link" href="#collection">Explorer la collection ↓</a></div><div class="hero-image"><span>MAISON NAYA · CONCEPT STORE</span></div></section>
@@ -46,7 +50,7 @@
 <section class="wrap story" id="maison"><div class="story-image" role="img" aria-label="Intérieur chaleureux aux matières naturelles"></div><div class="story-copy"><div class="label">L’esprit Maison Naya</div><h2>Un intérieur qui vous ressemble, pas une vitrine figée.</h2><p>Nous aimons les espaces qui racontent quelque chose de ceux qui les habitent. Des objets choisis avec attention, des matières qui vieillissent bien et des associations qui restent personnelles.</p><p>Maison Naya est un concept de boutique imaginé par DJELI FIL pour illustrer une expérience e-commerce éditoriale.</p><div class="values"><span>SÉLECTION SOIGNÉE</span><span>MATIÈRES SINCÈRES</span><span>ART DE VIVRE</span></div></div></section>
 <section class="contact" id="contact"><div class="wrap contact-row"><div><div class="label" style="color:#d8b69a">Un projet de boutique ?</div><h2>Votre marque mérite son propre univers.</h2><p>Cette boutique est un concept de démonstration. Vous souhaitez une expérience digitale adaptée à votre activité ? Parlons-en avec DJELI FIL.</p></div><a href="https://wa.me/2250707249678?text=Bonjour%20DJELI%20FIL%2C%20je%20souhaite%20parler%20d'un%20projet%20de%20boutique%20en%20ligne." target="_blank" rel="noopener noreferrer">Parler de mon projet ↗</a></div></section></main>
 <footer class="foot"><div class="wrap"><div class="foot-row"><strong>MAISON NAYA</strong><span>Objets · Matières · Art de vivre</span><span>© <span id="year"></span> · Concept de démonstration</span></div><div class="disclaimer">Maison Naya est une marque fictive et les produits/prix présentés sont des exemples de démonstration.</div></div></footer>
-<div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"><div class="modal-box"><button class="close" aria-label="Fermer">×</button><img src="" alt=""><div class="modal-copy"><div class="label">Détail de la pièce</div><h2 id="modal-title"></h2><strong class="modal-price"></strong><p class="modal-desc"></p><a href="#contact">Ce type de boutique m’intéresse ↗</a></div></div></div>
+<div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"><div class="modal-box"><button class="close" aria-label="Fermer">×</button><img src="" alt=""><div class="modal-copy"><div class="label">Détail de la pièce</div><h2 id="modal-title"></h2><strong class="modal-price"></strong><p class="modal-desc"></p><a class="modal-contact" href="#contact">Poser une question sur cette pièce ↗</a></div></div></div>
 <script>
 const menu=document.querySelector('.menu'),nav=document.querySelector('.navlinks');
 function closeNav(){nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.setAttribute('aria-label','Ouvrir le menu');menu.textContent='☰'}
@@ -66,6 +70,10 @@ document.querySelectorAll('.detail').forEach(button=>button.addEventListener('cl
  modal.querySelector('h2').textContent=p.dataset.name;
  modal.querySelector('.modal-price').textContent=Number(p.dataset.price).toLocaleString('fr-FR')+' F CFA';
  modal.querySelector('.modal-desc').textContent=p.dataset.description;
+ const inquiry='Bonjour Maison Naya, je souhaite avoir des informations sur '+p.dataset.name+' ('+Number(p.dataset.price).toLocaleString('fr-FR')+' F CFA).';
+ const contactLink=modal.querySelector('.modal-contact');
+ contactLink.href='https://wa.me/2250707249678?text='+encodeURIComponent(inquiry);
+ contactLink.target='_blank';contactLink.rel='noopener noreferrer';
  modal.classList.add('open');document.body.style.overflow='hidden';closeButton.focus();
 }));
 closeButton.addEventListener('click',closeModal);
