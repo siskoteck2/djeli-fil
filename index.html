@@ -147,6 +147,14 @@
 
 .toggle{display:none}
 @media(min-width:621px){.toggle{display:none!important}}
+
+/* Menu déroulant réservé au mobile : le header desktop reste inchangé */
+@media(max-width:620px){
+  .nav{position:relative}
+  .toggle{display:flex!important;align-items:center;justify-content:center}
+  .links{display:none}
+  .links.open{display:flex}
+}
 </style></head><body id="top">
 <div class="topline"><div class="wrap"><span>STUDIO DIGITAL INDÉPENDANT</span><span>ABIDJAN · CÔTE D’IVOIRE</span></div></div>
 <header class="header"><div class="wrap nav"><a class="brand" href="#accueil"><span class="mark">D.</span><span>DJELI FIL<small>STRATÉGIE · DESIGN · NUMÉRIQUE</small></span></a><button class="toggle" type="button" aria-label="Ouvrir le menu" aria-controls="site-menu" aria-expanded="false">☰</button><nav class="links" id="site-menu"><a href="#expertises">Expertises</a><a href="#tarifs">Tarifs</a><a href="#projets">Projets</a><a href="#studio">Le studio</a><a class="contact-link" href="#contact">Parler d’un projet ↗</a></nav></div></header>
