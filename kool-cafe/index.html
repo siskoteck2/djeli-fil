@@ -37,6 +37,23 @@
 
 .cart-row .qty button{min-width:34px;min-height:34px}
 .cart-row .qty span{min-width:18px;text-align:center;font-variant-numeric:tabular-nums}
+
+/* Animations discrètes : identité et interactions existantes préservées */
+.hero{isolation:isolate}
+.hero:after{animation:site-orbit 24s ease-in-out infinite alternate}
+@keyframes site-orbit{from{transform:translate3d(0,0,0) scale(.96)}to{transform:translate3d(-14px,12px,0) scale(1.035)}}
+.hero-grid > *{animation:site-arrive .8s cubic-bezier(.2,.7,.2,1) both}
+.hero-grid > *:nth-child(2){animation-delay:.14s}
+@keyframes site-arrive{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+.item{transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease}
+.item:hover{transform:translateY(-4px)}
+.motion-ready .motion-reveal{opacity:0;transform:translateY(20px);transition:opacity .62s ease,transform .62s cubic-bezier(.2,.7,.2,1)}
+.motion-ready .motion-reveal.is-visible{opacity:1;transform:translateY(0)}
+@media(max-width:620px){.item:hover{transform:none}}
+@media(prefers-reduced-motion:reduce){
+ .hero:after,.hero-grid > *,.item,.motion-ready .motion-reveal{animation:none!important;transition:none!important;transform:none!important;opacity:1!important}
+}
+
 </style></head><body>
 <header class="header"><div class="wrap nav"><a class="brand" href="#accueil"><span class="bean">✳</span><span><strong>KOOL Café</strong><small>LE GOÛT DES BONS MOMENTS</small></span></a><button class="menu" aria-label="Ouvrir le menu" aria-expanded="false">☰</button><nav class="navlinks"><a href="#histoire">Notre esprit</a><a href="#carte">La carte</a><a href="#visite">Nous trouver</a><button class="cart-open" id="open-cart">Ma commande <span id="cart-count">0</span></button></nav></div></header>
 <main id="contenu"><section class="hero" id="accueil"><div class="wrap hero-grid"><div class="hero-copy"><div class="eyebrow">Votre pause, à Treichville</div><h1>Un bon café.<br><em>Un vrai moment.</em></h1><p>Une boisson chaude, une fraîcheur à emporter ou quelques minutes pour souffler. Chez KOOL Café, chacun trouve sa pause.</p><div class="hero-actions"><a class="btn" href="#carte">Découvrir la carte ↓</a><a class="btn-outline" href="https://wa.me/2250710752363?text=Bonjour%20KOOL%20Caf%C3%A9%2C%20je%20souhaite%20commander." target="_blank" rel="noopener noreferrer">Commander sur WhatsApp ↗</a></div></div><div class="hero-photo"><span class="hero-stamp">La pause<br>vous attend.</span></div></div></section>
@@ -72,4 +89,20 @@ document.addEventListener('keydown',e=>{
  }
 });
 document.getElementById('send-order').addEventListener('click',()=>{const list=[...cart.values()];if(!list.length)return;const total=list.reduce((s,x)=>s+x.quantity*x.price,0),type=document.querySelector('input[name="order-type"]:checked').value,name=document.getElementById('customer-name').value.trim(),note=document.getElementById('customer-note').value.trim(),msg=['Bonjour KOOL Café, je souhaite passer cette commande :','',...list.map(x=>'• '+x.name+' x '+x.quantity+' = '+money(x.quantity*x.price)),'','Mode : '+type,...(name?['Prénom : '+name]:[]),...(note?['Précision : '+note]:[]),'TOTAL : '+money(total),'','Merci de me confirmer la disponibilité et les modalités.'].join('\n');window.open('https://wa.me/2250710752363?text='+encodeURIComponent(msg),'_blank','noopener,noreferrer')});const menuButton=document.querySelector('.menu'),navLinks=document.querySelector('.navlinks');function closeMenu(){navLinks.classList.remove('open');menuButton.setAttribute('aria-expanded','false');menuButton.setAttribute('aria-label','Ouvrir le menu');menuButton.textContent='☰'}menuButton.addEventListener('click',()=>{const o=navLinks.classList.toggle('open');menuButton.setAttribute('aria-expanded',String(o));menuButton.setAttribute('aria-label',o?'Fermer le menu':'Ouvrir le menu');menuButton.textContent=o?'×':'☰'});navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});document.getElementById('year').textContent=new Date().getFullYear();render();
+
+/* Apparitions au défilement, sans bibliothèque externe ni impact sur les commandes */
+try{
+ const motionTargets=document.querySelectorAll('.story > *, .menu-head > *, .item, .visit-grid > *');
+ if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window){
+  document.body.classList.add('motion-ready');
+  motionTargets.forEach(el=>el.classList.add('motion-reveal'));
+  const observer=new IntersectionObserver(entries=>{
+   entries.forEach(entry=>{
+    if(entry.isIntersecting){entry.target.classList.add('is-visible');observer.unobserve(entry.target)}
+   });
+  },{threshold:.1,rootMargin:'0px 0px -28px 0px'});
+  motionTargets.forEach(el=>observer.observe(el));
+ }
+}catch(error){/* Les contenus restent visibles si les animations sont indisponibles. */}
+
 </script></body></html>
