@@ -77,6 +77,23 @@
   .product-image{height:260px}
   .product-bottom{flex-direction:row;align-items:center;justify-content:space-between;flex-wrap:wrap}
 }
+
+/* Animations discrètes : identité et interactions existantes préservées */
+.hero{isolation:isolate}
+.hero:after{animation:site-orbit 24s ease-in-out infinite alternate}
+@keyframes site-orbit{from{transform:translate3d(0,0,0) scale(.96)}to{transform:translate3d(-14px,12px,0) scale(1.035)}}
+.hero-copy, .hero-image{animation:site-arrive .8s cubic-bezier(.2,.7,.2,1) both}
+.hero-copy, .hero-image:nth-child(2){animation-delay:.14s}
+@keyframes site-arrive{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+.product{transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease}
+.product:hover{transform:translateY(-4px)}
+.motion-ready .motion-reveal{opacity:0;transform:translateY(20px);transition:opacity .62s ease,transform .62s cubic-bezier(.2,.7,.2,1)}
+.motion-ready .motion-reveal.is-visible{opacity:1;transform:translateY(0)}
+@media(max-width:620px){.product:hover{transform:none}}
+@media(prefers-reduced-motion:reduce){
+ .hero:after,.hero-copy, .hero-image,.product,.motion-ready .motion-reveal{animation:none!important;transition:none!important;transform:none!important;opacity:1!important}
+}
+
 </style></head><body>
 <header class="header"><div class="wrap nav"><a class="brand" href="#accueil">MAISON NAYA<small>OBJETS · MATIÈRES · ART DE VIVRE</small></a><button class="menu" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="site-navigation">☰</button><nav class="navlinks" id="site-navigation"><a href="#collection">La collection</a><a href="#maison">La maison</a><a href="#contact">Contact</a><a class="contact-link" href="#contact">Découvrir l’univers ↗</a></nav></div></header>
 <main><section class="hero" id="accueil"><div class="hero-copy"><div class="eyebrow">Une maison, mille façons d’habiter</div><h1>Le beau<br>se cache dans<br><em>les détails.</em></h1><p>Des objets choisis pour leur matière, leur présence et la sensation qu’ils apportent à une pièce. Une invitation à composer un intérieur qui vous ressemble.</p><a class="hero-link" href="#collection">Explorer la collection ↓</a></div><div class="hero-image"><span>MAISON NAYA · CONCEPT STORE</span></div></section>
@@ -150,4 +167,20 @@ document.addEventListener('keydown',e=>{
  }
 });
 document.getElementById('year').textContent=new Date().getFullYear();
+
+/* Apparitions au défilement, sans bibliothèque externe ni impact sur les commandes */
+try{
+ const motionTargets=document.querySelectorAll('.manifesto > *, .product, .story-image, .story-copy, .contact > *');
+ if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window){
+  document.body.classList.add('motion-ready');
+  motionTargets.forEach(el=>el.classList.add('motion-reveal'));
+  const observer=new IntersectionObserver(entries=>{
+   entries.forEach(entry=>{
+    if(entry.isIntersecting){entry.target.classList.add('is-visible');observer.unobserve(entry.target)}
+   });
+  },{threshold:.1,rootMargin:'0px 0px -28px 0px'});
+  motionTargets.forEach(el=>observer.observe(el));
+ }
+}catch(error){/* Les contenus restent visibles si les animations sont indisponibles. */}
+
 </script></body></html>
